@@ -1,1 +1,21 @@
-
+{
+  "enabled": true,
+  "auths": [
+    {
+      "enabled": true,
+      "name": "FAKE LAG",
+      "ownerid": "2hHNM3m44i",
+      "secret": "7058bd2a23c7b5bd0463721bf97da407baf75fe83a037da81038082dc511dd5f",
+      "version": "1.0",
+      "api_url": "https://licenseauth.com/api/1.3/"
+    },
+    {
+      "enabled": true,
+      "name": "SECOND APP NAME",
+      "ownerid": "10CharID00",
+      "secret": "64CharSecretKeyHere...",
+      "version": "1.0",
+      "api_url": "https://licenseauth.com/api/1.3/"
+    }
+  ]
+}
